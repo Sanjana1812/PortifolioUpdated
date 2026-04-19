@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 3.75rem;
+  }
+
+  body {
+    @apply bg-ink-950 text-cream font-sans antialiased;
+  }
+
+  ::selection {
+    background: rgba(138, 132, 176, 0.28);
+  }
+
+  a {
+    @apply text-cream underline-offset-4;
+  }
+
+  a:hover {
+    @apply text-cream;
+  }
+}
